@@ -1,0 +1,6 @@
+cc -I. -O2 -std=c11 -Wall -Wextra -Wpedantic tests/test_sort.c shellsort.c quicksort.c cubesort.c sortctx.c workload.c -o build/test_sort
+./build/test_sort
+PASS shell       : 3364 cases; 2284 unstable cases observed
+PASS quick       : 3364 cases; 2031 unstable cases observed
+PASS cube_variant: 3364 cases; 0 unstable cases observed
+PASS: ascending/descending, permutation, duplicate tags, boundary sizes, NULL stats, int and strings vs qsort

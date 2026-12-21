@@ -1,0 +1,6 @@
+cc -I. -O1 -g -std=c11 -Wall -Wextra -Wpedantic -fsanitize=address,undefined -fno-omit-frame-pointer tests/test_sort.c shellsort.c quicksort.c cubesort.c sortctx.c workload.c -o build/test_sanitize
+./build/test_sanitize
+==69==LeakSanitizer has encountered a fatal error.
+==69==HINT: For debugging, try setting environment variable LSAN_OPTIONS=verbosity=1:log_threads=1
+==69==HINT: LeakSanitizer does not work under ptrace (strace, gdb, etc)
+make: *** [Makefile:30: sanitize] Error 1
